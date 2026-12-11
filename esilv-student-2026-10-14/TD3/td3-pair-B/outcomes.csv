@@ -1,0 +1,7 @@
+configuration,correct,incorrect,abstentions,incorrect_cases,abstention_cases
+gpt-oss-20b alone,18,2,0,C02 C11,
+gpt-oss-120b alone,20,0,0,,
+day model alone,18,2,0,C18 C19,
+2-of-3 quorum of TD 2,18,1,1,C09,C17
+2-of-3 quorum of the day,20,0,0,,
+routing rule of TD 2 (dashboard column),20,0,0,,

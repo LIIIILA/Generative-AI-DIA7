@@ -1,0 +1,7 @@
+configuration,calls_per_question_usd,incorrect,abstentions,errors_part_usd,abstentions_part_usd,total_per_question_usd
+gpt-oss-20b alone,0.00019986,2 of 20,0 of 20,2.00,0.00,2.00019986
+gpt-oss-120b alone,0.00041069,0 of 20,0 of 20,0.00,0.00,0.00041069
+day model alone,N/A,2 of 20,0 of 20,2.00,0.00,N/A
+2-of-3 quorum of TD 2,N/A,1 of 20,1 of 20,1.00,0.50,N/A
+2-of-3 quorum of the day,N/A,0 of 20,0 of 20,0.00,0.00,N/A
+routing rule of TD 2 (dashboard column),0.00107477,0 of 20,0 of 20,0.00,0.00,0.00107477
